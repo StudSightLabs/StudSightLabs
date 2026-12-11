@@ -13,9 +13,15 @@ Most Roblox games lose new players in the first few minutes and never find out w
     <td align="center" width="25%"><img src="assets/icon_quests.png" width="64"><br><b><a href="https://create.roblox.com/store/asset/77792589001363">Daily Quests Kit</a></b><br><sub>Rotating quests with rewards</sub></td>
     <td align="center" width="25%"><img src="assets/icon_seasonpass.png" width="64"><br><b><a href="https://create.roblox.com/store/asset/131343552059509">Battle Pass Kit</a></b><br><sub>Free and premium tiers</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="25%"><img src="assets/icon_playtime.png" width="64"><br><b><a href="https://create.roblox.com/store/asset/116691091274350">Playtime Gifts Kit</a></b><br><sub>Rewards for time played</sub></td>
+    <td align="center" width="25%"><img src="assets/icon_spin.png" width="64"><br><b><a href="https://create.roblox.com/store/asset/131903106600894">Daily Spin Kit</a></b><br><sub>Odds shown, server picked</sub></td>
+    <td align="center" width="25%"><img src="assets/icon_codes.png" width="64"><br><b><a href="https://create.roblox.com/store/asset/88706154048020">Promo Codes Kit</a></b><br><sub>Free. One use per player</sub></td>
+    <td align="center" width="25%"><br><b><a href="https://payhip.com/b/c4l78">Install service</a></b><br><sub>Any 3 kits set up in your game, $49</sub></td>
+  </tr>
 </table>
 
-**Try all four in one game:** [StudSight Kits Demo](https://www.roblox.com/games/95156191392244)
+**Try all seven in one game:** [StudSight Kits Demo](https://www.roblox.com/games/95156191392244)
 
 ### Free and open source
 
