@@ -28,10 +28,10 @@ Most Roblox games lose new players in the first few minutes and never find out w
 
 - Plain, readable Luau. No obfuscation, no remote code loading.
 - Purchases and rewards checked on the server.
-- Every kit is play-tested in Studio before release. AI helps write the code; a person tests and ships it.
+- Every kit is installed and play-tested by hand in Studio before release.
 
 ### Get the kits
 
 [StudSightLabs on Roblox](https://www.roblox.com/users/12055758107/profile) · [Downloads and bundle on Payhip](https://payhip.com/StudSightLabs) · [Guides](https://payhip.com/StudSightLabs/blog/news)
 
-<sub>Not affiliated with or endorsed by Roblox Corporation.</sub>
+<sub>Built with help from AI coding tools. Not affiliated with or endorsed by Roblox Corporation.</sub>
